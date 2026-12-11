@@ -166,6 +166,7 @@
   - xrptoolkit.com <sup>testnet</sup>[🌎](https://test.xrptoolkit.com/) <sup>mainnet</sup>[🌎](https://www.xrptoolkit.com/) <sub>*DEX. manage crypto assets. send, receive and trade crypto assets on the XRP Ledger*</sub>
   - ~~xrplorer~~ <sup>[🪦](/index/sinking.gif)</sup>[🌎](https://xrplorer.com/)
   - gatehub explorer [🌎](https://gatehub.net/explorer)
+  - **XORA** [🌎](https://xora.finance/) <sub>*Custodial XRP & multi-asset yield account (web & Telegram Mini App) with on-chain XRPL treasury transparency*</sub>
   - paystring [🌎](https://paystring.org/) <sub>*The Universal Payment Identifier. A better way for your users to send and receive payments*</sub>
   - xrphone.app [🌎](https://www.xrphone.app/) [🧱](https://github.com/jremi/xrphone) [▶️](https://youtu.be/30uDmbyour0) [⏭️](https://www.youtube.com/@jzbg7924) <sub>*invoice accounting bridge for the XRP Ledger*</sub>
   - blocktr.ac [🌎](https://blocktr.ac/) <sub>*Monitor your Blockchain account (including xrpl)*</sub>
